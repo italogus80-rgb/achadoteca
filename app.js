@@ -62,3 +62,12 @@ async function init() {
   observe();
 }
 init();
+
+(function(){
+  if (localStorage.getItem('privOk')) return;
+  const b = document.createElement('div');
+  b.className = 'priv';
+  b.innerHTML = '<p>🍪 Este site não coleta seus dados. Ao clicar nos links, a Amazon pode usar cookies. <a href="politica-de-privacidade.html">Saiba mais</a></p><button class="btn" type="button">Entendi</button>';
+  b.querySelector('button').onclick = () => { localStorage.setItem('privOk', '1'); b.remove(); };
+  document.body.appendChild(b);
+})();
