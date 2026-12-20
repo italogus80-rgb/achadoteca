@@ -1,28 +1,118 @@
 {
-  "tag": "achadoteca-20",
-  "products": [
-    {"nome": "Bíblia Ilustrada da Criança", "descricao": "Capa dura com passagens bíblicas em linguagem simples para os pequenos.", "secao": "pequenos", "categoria": "biblias", "imagem": "https://m.media-amazon.com/images/I/710pVLRFj2L._AC_SL500_.jpg", "asin": "6556177660", "link": "https://link.amazon/B04Bfjy9y"},
-    {"nome": "Bíblia Infantil Ilustrada – Smilingüido", "descricao": "Doze histórias com os personagens mais queridos da Bíblia.", "secao": "pequenos", "categoria": "biblias", "imagem": "", "asin": "B07HSKMNFF"},
-    {"nome": "Bíblia Infantil Ilustrada – Penkal Books", "descricao": "Livro cristão ilustrado com histórias bíblicas para crianças de 3 a 11 anos.", "secao": "pequenos", "categoria": "biblias", "imagem": "", "asin": "6527704798"},
-    {"nome": "Histórias da Bíblia para Crianças", "descricao": "29 passagens bíblicas amadas, recontadas e ilustradas.", "secao": "pequenos", "categoria": "historias", "imagem": "", "asin": "6556175064"},
-    {"nome": "Crianças da Bíblia – Volume 1", "descricao": "33 histórias sobre filhos de Deus, para crianças de 5 a 10 anos.", "secao": "pequenos", "categoria": "historias", "imagem": "", "asin": "655350654X"},
-    {"nome": "Histórias Bíblicas – Caixa com 6 volumes", "descricao": "Box com A Criação, A Arca de Noé, Davi e Golias e mais.", "secao": "pequenos", "categoria": "historias", "imagem": "", "asin": "8538026542"},
-    {"nome": "Jogo da Memória Arca de Noé – 40 peças", "descricao": "Jogo da memória da Pais & Filhos para brincar em família.", "secao": "pequenos", "categoria": "jogos", "imagem": "", "asin": "B07FMBG9PW"},
-    {"nome": "Quebra-Cabeça Bíblico Arca de Noé – Carlu", "descricao": "Quebra-cabeça colorido com 108 peças da Arca de Noé.", "secao": "pequenos", "categoria": "quebra-cabecas", "imagem": "", "asin": "B07BH4XK53"},
-    {"nome": "Desenhos para Colorir Cristão", "descricao": "80 páginas com desenhos e versículos curtinhos para colorir.", "secao": "pequenos", "categoria": "colorir", "imagem": "", "asin": "B0F7FSHB6F"},
-    {"nome": "Colorindo com Jesus", "descricao": "77 histórias bíblicas para colorir, cada uma com um versículo.", "secao": "pequenos", "categoria": "colorir", "imagem": "", "asin": "B0F6V926KX"},
-
-    {"nome": "Pote Hermético Organizador 4 em 1 – 2,3 L", "descricao": "Quatro divisões em um só pote para organizar a cozinha.", "secao": "geral", "categoria": "casa-cozinha", "imagem": "", "asin": "B0DNNG8Y45"},
-    {"nome": "Kit 3 Potes Herméticos Empilháveis", "descricao": "Potes com trava, livres de BPA, em três tamanhos.", "secao": "geral", "categoria": "casa-cozinha", "imagem": "", "asin": "B0CVYXHZN3"},
-    {"nome": "Organizador Hermético com 8 Divisórias", "descricao": "Ótimo para frutas, legumes e temperos na geladeira.", "secao": "geral", "categoria": "casa-cozinha", "imagem": "", "asin": "B0GX3DZWB6"},
-    {"nome": "Air Fryer Philco 12L PFR2200P", "descricao": "Uma das fritadeiras sem óleo mais procuradas.", "secao": "geral", "categoria": "casa-cozinha", "imagem": "", "asin": "TROCAR"},
-
-    {"nome": "Xiaomi Redmi Buds 6 Active", "descricao": "Fone Bluetooth 5.4 com até 30h de bateria.", "secao": "geral", "categoria": "tech", "imagem": "", "asin": "B0D9H19PBL"},
-    {"nome": "Xiaomi Redmi Buds 4 Pro", "descricao": "Fone sem fio com cancelamento de ruído ativo.", "secao": "geral", "categoria": "tech", "imagem": "", "asin": "B0B3XHFPJH"},
-    {"nome": "Geonav Power Bank 10.000mAh MagSafe", "descricao": "Carregador portátil por indução com suporte dobrável.", "secao": "geral", "categoria": "tech", "imagem": "", "asin": "B0C9QSV82F"},
-    {"nome": "Power Bank Hersil com suporte de celular", "descricao": "Leve, com suporte dobrável embutido.", "secao": "geral", "categoria": "tech", "imagem": "", "asin": "B0CDSZTPHQ"},
-
-    {"nome": "Kit Mordedor Bebê – 8 peças", "descricao": "Mordedores coloridos e atóxicos, a partir dos 3 meses.", "secao": "geral", "categoria": "infantil", "imagem": "", "asin": "B0G3CNCDTB"},
-    {"nome": "Quebra-Cabeça Arca de Noé 60 peças – Pais & Filhos", "descricao": "Para crianças de 4 a 10 anos.", "secao": "geral", "categoria": "infantil", "imagem": "", "asin": "TROCAR"}
-  ]
+ "tag": "achadoteca-20",
+ "products": [
+  {
+   "nome": "As Mais Belas Histórias da Bíblia – Maletinha com alça",
+   "descricao": "Maletinha cheia de histórias bíblicas para levar para todo lugar.",
+   "secao": "pequenos",
+   "categoria": "historias",
+   "imagem": "https://m.media-amazon.com/images/I/61D-fNuHCSL._AC_SL500_.jpg",
+   "asin": "853763963X"
+  },
+  {
+   "nome": "A Bíblia Ilustrada da Criança",
+   "descricao": "Capa dura com passagens bíblicas em linguagem simples para os pequenos.",
+   "secao": "pequenos",
+   "categoria": "biblias",
+   "imagem": "https://m.media-amazon.com/images/I/710pVLRFj2L._AC_SL500_.jpg",
+   "asin": "6556177660",
+   "link": "https://link.amazon/B04Bfjy9y"
+  },
+  {
+   "nome": "Histórias da Bíblia para Crianças",
+   "descricao": "29 passagens bíblicas amadas, recontadas e ilustradas.",
+   "secao": "pequenos",
+   "categoria": "historias",
+   "imagem": "https://m.media-amazon.com/images/I/713-ZFe47eL._AC_SL500_.jpg",
+   "asin": "6556175064"
+  },
+  {
+   "nome": "Bíblia NTLH Smilingüido para Criança",
+   "descricao": "Letra maior, com mapa e capa dura ilustrada, pensada para as crianças.",
+   "secao": "pequenos",
+   "categoria": "biblias",
+   "imagem": "https://m.media-amazon.com/images/I/61z0kJfGLVL._AC_SL500_.jpg",
+   "asin": "8531116961"
+  },
+  {
+   "nome": "Bíblia em Ação – perguntas e respostas",
+   "descricao": "Livro de perguntas e respostas para testar o que a criançada sabe da Bíblia.",
+   "secao": "pequenos",
+   "categoria": "jogos",
+   "imagem": "https://m.media-amazon.com/images/I/7114ag-icGL._AC_SL500_.jpg",
+   "asin": "6556555223"
+  },
+  {
+   "nome": "Colorir & Atividades: Bíblia – Passatempos",
+   "descricao": "Passatempos e desenhos para colorir com temas bíblicos.",
+   "secao": "pequenos",
+   "categoria": "colorir",
+   "imagem": "https://m.media-amazon.com/images/I/61LvlR1t5QL._AC_SL500_.jpg",
+   "asin": "8573989963"
+  },
+  {
+   "nome": "Grandes Heroínas da Bíblia",
+   "descricao": "Histórias de mulheres corajosas da Bíblia para ler em família.",
+   "secao": "pequenos",
+   "categoria": "historias",
+   "imagem": "https://m.media-amazon.com/images/I/71x7nWWrJQL._AC_SL500_.jpg",
+   "asin": "8538090585"
+  },
+  {
+   "nome": "Maravilhas da Bíblia: Bíblia do Bebê",
+   "descricao": "Uma Bíblia pensada para os bebês, para começar a ler em família.",
+   "secao": "pequenos",
+   "categoria": "biblias",
+   "imagem": "https://m.media-amazon.com/images/I/61356MW06sL._AC_SL500_.jpg",
+   "asin": "8533100086"
+  },
+  {
+   "nome": "Ler e Brincar: Histórias Bíblicas",
+   "descricao": "Livro para ler e brincar com as histórias da Bíblia.",
+   "secao": "pequenos",
+   "categoria": "historias",
+   "imagem": "https://m.media-amazon.com/images/I/613ShR4xI+L._AC_SL500_.jpg",
+   "asin": "8594724101"
+  },
+  {
+   "nome": "Quebra-Cabeça: A Arca de Noé",
+   "descricao": "Livro com quebra-cabeças da série Aventuras Bíblicas, com a história da Arca de Noé.",
+   "secao": "pequenos",
+   "categoria": "quebra-cabecas",
+   "imagem": "https://m.media-amazon.com/images/I/61Ij0GUDTLL._AC_SL500_.jpg",
+   "asin": "8537641901"
+  },
+  {
+   "nome": "Pró-Games: Bíblia em Quadrinhos",
+   "descricao": "Bíblia em quadrinhos para a criançada se divertir com as histórias.",
+   "secao": "pequenos",
+   "categoria": "historias",
+   "imagem": "https://m.media-amazon.com/images/I/61ti-t1kHNL._AC_SL500_.jpg",
+   "asin": "6598316502"
+  },
+  {
+   "nome": "Jogo Quem Sou Eu – 24 personagens bíblicos",
+   "descricao": "Jogo de adivinhação com 24 personagens bíblicos.",
+   "secao": "pequenos",
+   "categoria": "jogos",
+   "imagem": "https://m.media-amazon.com/images/I/71fDFTo7IpL._AC_SL500_.jpg",
+   "asin": "B0HWCP5KHB"
+  },
+  {
+   "nome": "Jogo do Judas – 55 cartas (Pais & Filhos)",
+   "descricao": "Jogo de cartas bíblico infantil para brincar em família.",
+   "secao": "pequenos",
+   "categoria": "jogos",
+   "imagem": "https://m.media-amazon.com/images/I/61M8oj+C-PL._AC_SL500_.jpg",
+   "asin": "B0GTX19PYB"
+  },
+  {
+   "nome": "Jogo Moisés Abre o Mar Vermelho (Pais & Filhos)",
+   "descricao": "Jogo infantil com a história de Moisés e o Mar Vermelho.",
+   "secao": "pequenos",
+   "categoria": "jogos",
+   "imagem": "https://m.media-amazon.com/images/I/61DzBj3G6rL._AC_SL500_.jpg",
+   "asin": "B0GTRVHG2N"
+  }
+ ]
 }
