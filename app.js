@@ -19,7 +19,7 @@ function card(p, tag) {
   const img = p.imagem
     ? `<img src="${esc(p.imagem)}" alt="${esc(p.nome)}" loading="lazy" width="400" height="400">`
     : `<span class="emoji" aria-hidden="true">${emoji}</span>`;
-  const href = `https://www.amazon.com.br/dp/${encodeURIComponent(p.asin)}?tag=${tag}`;
+  const href = p.link || `https://www.amazon.com.br/dp/${encodeURIComponent(p.asin)}?tag=${tag}`;
   return `<article class="card reveal">
     <div class="thumb">${img}</div>
     <div class="body"><h3>${esc(p.nome)}</h3><p>${esc(p.descricao)}</p>
@@ -45,7 +45,7 @@ async function init() {
   const secao = root.dataset.secao;
   try {
     const data = await (await fetch("products.json")).json();
-    const list = data.products.filter(p => p.secao === secao && p.asin && p.asin !== "TROCAR");
+    const list = data.products.filter(p => p.secao === secao && (p.link || (p.asin && p.asin !== "TROCAR")));
     root.innerHTML = ORDER[secao].map(c => {
       const items = list.filter(p => p.categoria === c);
       if (!items.length) return "";
