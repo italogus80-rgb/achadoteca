@@ -1,0 +1,28 @@
+{
+  "tag": "achadoteca-20",
+  "products": [
+    {"nome": "Bíblia Ilustrada da Criança", "descricao": "Capa dura com passagens bíblicas em linguagem simples para os pequenos.", "secao": "pequenos", "categoria": "biblias", "imagem": "", "asin": "6556177660"},
+    {"nome": "Bíblia Infantil Ilustrada – Smilingüido", "descricao": "Doze histórias com os personagens mais queridos da Bíblia.", "secao": "pequenos", "categoria": "biblias", "imagem": "", "asin": "B07HSKMNFF"},
+    {"nome": "Bíblia Infantil Ilustrada – Penkal Books", "descricao": "Livro cristão ilustrado com histórias bíblicas para crianças de 3 a 11 anos.", "secao": "pequenos", "categoria": "biblias", "imagem": "", "asin": "6527704798"},
+    {"nome": "Histórias da Bíblia para Crianças", "descricao": "29 passagens bíblicas amadas, recontadas e ilustradas.", "secao": "pequenos", "categoria": "historias", "imagem": "", "asin": "6556175064"},
+    {"nome": "Crianças da Bíblia – Volume 1", "descricao": "33 histórias sobre filhos de Deus, para crianças de 5 a 10 anos.", "secao": "pequenos", "categoria": "historias", "imagem": "", "asin": "655350654X"},
+    {"nome": "Histórias Bíblicas – Caixa com 6 volumes", "descricao": "Box com A Criação, A Arca de Noé, Davi e Golias e mais.", "secao": "pequenos", "categoria": "historias", "imagem": "", "asin": "8538026542"},
+    {"nome": "Jogo da Memória Arca de Noé – 40 peças", "descricao": "Jogo da memória da Pais & Filhos para brincar em família.", "secao": "pequenos", "categoria": "jogos", "imagem": "", "asin": "B07FMBG9PW"},
+    {"nome": "Quebra-Cabeça Bíblico Arca de Noé – Carlu", "descricao": "Quebra-cabeça colorido com 108 peças da Arca de Noé.", "secao": "pequenos", "categoria": "quebra-cabecas", "imagem": "", "asin": "B07BH4XK53"},
+    {"nome": "Desenhos para Colorir Cristão", "descricao": "80 páginas com desenhos e versículos curtinhos para colorir.", "secao": "pequenos", "categoria": "colorir", "imagem": "", "asin": "B0F7FSHB6F"},
+    {"nome": "Colorindo com Jesus", "descricao": "77 histórias bíblicas para colorir, cada uma com um versículo.", "secao": "pequenos", "categoria": "colorir", "imagem": "", "asin": "B0F6V926KX"},
+
+    {"nome": "Pote Hermético Organizador 4 em 1 – 2,3 L", "descricao": "Quatro divisões em um só pote para organizar a cozinha.", "secao": "geral", "categoria": "casa-cozinha", "imagem": "", "asin": "B0DNNG8Y45"},
+    {"nome": "Kit 3 Potes Herméticos Empilháveis", "descricao": "Potes com trava, livres de BPA, em três tamanhos.", "secao": "geral", "categoria": "casa-cozinha", "imagem": "", "asin": "B0CVYXHZN3"},
+    {"nome": "Organizador Hermético com 8 Divisórias", "descricao": "Ótimo para frutas, legumes e temperos na geladeira.", "secao": "geral", "categoria": "casa-cozinha", "imagem": "", "asin": "B0GX3DZWB6"},
+    {"nome": "Air Fryer Philco 12L PFR2200P", "descricao": "Uma das fritadeiras sem óleo mais procuradas.", "secao": "geral", "categoria": "casa-cozinha", "imagem": "", "asin": "TROCAR"},
+
+    {"nome": "Xiaomi Redmi Buds 6 Active", "descricao": "Fone Bluetooth 5.4 com até 30h de bateria.", "secao": "geral", "categoria": "tech", "imagem": "", "asin": "B0D9H19PBL"},
+    {"nome": "Xiaomi Redmi Buds 4 Pro", "descricao": "Fone sem fio com cancelamento de ruído ativo.", "secao": "geral", "categoria": "tech", "imagem": "", "asin": "B0B3XHFPJH"},
+    {"nome": "Geonav Power Bank 10.000mAh MagSafe", "descricao": "Carregador portátil por indução com suporte dobrável.", "secao": "geral", "categoria": "tech", "imagem": "", "asin": "B0C9QSV82F"},
+    {"nome": "Power Bank Hersil com suporte de celular", "descricao": "Leve, com suporte dobrável embutido.", "secao": "geral", "categoria": "tech", "imagem": "", "asin": "B0CDSZTPHQ"},
+
+    {"nome": "Kit Mordedor Bebê – 8 peças", "descricao": "Mordedores coloridos e atóxicos, a partir dos 3 meses.", "secao": "geral", "categoria": "infantil", "imagem": "", "asin": "B0G3CNCDTB"},
+    {"nome": "Quebra-Cabeça Arca de Noé 60 peças – Pais & Filhos", "descricao": "Para crianças de 4 a 10 anos.", "secao": "geral", "categoria": "infantil", "imagem": "", "asin": "TROCAR"}
+  ]
+}
