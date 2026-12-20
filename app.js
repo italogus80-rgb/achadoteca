@@ -1,5 +1,5 @@
 const CATS = {
-  "casa-cozinha": ["🍳", "Casa e cozinha"],
+  "casa-cozinha": ["🏠", "Casa e cozinha"],
   "tech": ["🎧", "Tech e acessórios"],
   "infantil": ["🧸", "Infantil"],
   "biblias": ["📖", "Bíblias ilustradas"],
@@ -20,10 +20,12 @@ function card(p, tag) {
     ? `<img src="${esc(p.imagem)}" alt="${esc(p.nome)}" loading="lazy" width="400" height="400">`
     : `<span class="emoji" aria-hidden="true">${emoji}</span>`;
   const href = p.link || `https://www.amazon.com.br/dp/${encodeURIComponent(p.asin)}?tag=${tag}`;
-  return `<article class="card reveal">
-    <div class="thumb">${img}</div>
+  const selo = p.selo ? `<span class="selo">${esc(p.selo)}</span>` : "";
+  return `<article class="card reveal" data-nome="${esc(p.nome.toLowerCase())}">
+    <div class="thumb">${selo}${img}</div>
     <div class="body"><h3>${esc(p.nome)}</h3><p>${esc(p.descricao)}</p>
-    <a class="btn" href="${href}" target="_blank" rel="nofollow sponsored noopener">Ver na Amazon</a></div></article>`;
+    <a class="btn" href="${href}" target="_blank" rel="nofollow sponsored noopener">Ver na Amazon</a>
+    <small class="micro">Confira preço e entrega na Amazon</small></div></article>`;
 }
 
 function observe() {
@@ -39,6 +41,21 @@ function observe() {
   });
 }
 
+function ligarBusca() {
+  const input = document.getElementById("busca");
+  if (!input) return;
+  input.addEventListener("input", () => {
+    const q = input.value.trim().toLowerCase();
+    document.querySelectorAll("#produtos .card").forEach(c => {
+      c.style.display = !q || c.dataset.nome.includes(q) ? "" : "none";
+      if (q) c.classList.add("in");
+    });
+    document.querySelectorAll("#produtos .cat").forEach(s => {
+      s.style.display = [...s.querySelectorAll(".card")].some(c => c.style.display !== "none") ? "" : "none";
+    });
+  });
+}
+
 async function init() {
   const root = document.getElementById("produtos");
   if (!root) return observe();
@@ -46,24 +63,35 @@ async function init() {
   try {
     const data = await (await fetch("products.json")).json();
     const list = data.products.filter(p => p.secao === secao && (p.link || (p.asin && p.asin !== "TROCAR")));
-    root.innerHTML = ORDER[secao].map(c => {
+    const destaques = list.filter(p => p.destaque);
+    let html = "";
+    if (destaques.length) {
+      html += `<section class="cat destaques" id="destaques"><h2 class="reveal">⭐ Seleção da casa</h2>
+        <p class="sub">Os achados que a gente mais recomenda agora.</p>
+        <div class="grid">${destaques.map(p => card(p, data.tag)).join("")}</div></section>`;
+    }
+    html += ORDER[secao].map(c => {
       const items = list.filter(p => p.categoria === c);
       if (!items.length) return "";
       const [emo, label] = CATS[c];
       return `<section class="cat" id="${c}"><h2 class="reveal">${emo} ${label}</h2>
         <div class="grid">${items.map(p => card(p, data.tag)).join("")}</div></section>`;
-    }).join("") || "<p>Em breve, novos achados!</p>";
+    }).join("");
+    root.innerHTML = html || "<p>Em breve, novos achados!</p>";
     const nav = document.getElementById("chips");
     if (nav) nav.innerHTML = ORDER[secao].filter(c => list.some(p => p.categoria === c))
-      .map(c => `<a href="#${c}">${CATS[c][0]} ${CATS[c][1]}</a>`).join("");
+      .map(c => `<a href="#${c}"><span>${CATS[c][0]}</span>${CATS[c][1]}<em>${list.filter(p => p.categoria === c).length}</em></a>`).join("");
   } catch (e) {
     root.innerHTML = "<p>Não foi possível carregar os produtos agora.</p>";
   }
+  ligarBusca();
   observe();
 }
 init();
 
 (function(){
+  const w = document.getElementById("zap");
+  if (w) w.href = "https://wa.me/?text=" + encodeURIComponent("Olha os achados que encontrei: " + location.origin + location.pathname);
   if (localStorage.getItem('privOk')) return;
   const b = document.createElement('div');
   b.className = 'priv';

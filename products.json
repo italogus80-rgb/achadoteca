@@ -7,7 +7,9 @@
    "secao": "pequenos",
    "categoria": "historias",
    "imagem": "https://m.media-amazon.com/images/I/61D-fNuHCSL._AC_SL500_.jpg",
-   "asin": "853763963X"
+   "asin": "853763963X",
+   "destaque": true,
+   "selo": "🎁 Boa ideia de presente"
   },
   {
    "nome": "A Bíblia Ilustrada da Criança",
@@ -16,7 +18,9 @@
    "categoria": "biblias",
    "imagem": "https://m.media-amazon.com/images/I/710pVLRFj2L._AC_SL500_.jpg",
    "asin": "6556177660",
-   "link": "https://link.amazon/B04Bfjy9y"
+   "link": "https://link.amazon/B04Bfjy9y",
+   "destaque": true,
+   "selo": "⭐ Seleção da casa"
   },
   {
    "nome": "Histórias da Bíblia para Crianças",
@@ -24,7 +28,9 @@
    "secao": "pequenos",
    "categoria": "historias",
    "imagem": "https://m.media-amazon.com/images/I/713-ZFe47eL._AC_SL500_.jpg",
-   "asin": "6556175064"
+   "asin": "6556175064",
+   "destaque": true,
+   "selo": "⭐ Seleção da casa"
   },
   {
    "nome": "Bíblia NTLH Smilingüido para Criança",
@@ -112,7 +118,233 @@
    "secao": "pequenos",
    "categoria": "jogos",
    "imagem": "https://m.media-amazon.com/images/I/61DzBj3G6rL._AC_SL500_.jpg",
-   "asin": "B0GTRVHG2N"
+   "asin": "B0GTRVHG2N",
+   "destaque": true,
+   "selo": "🎁 Boa ideia de presente"
+  },
+  {
+   "nome": "Kit 10 Panos Mágicos de Microfibra",
+   "descricao": "Reutilizáveis, super absorventes e não riscam. Servem na cozinha, no carro e na casa toda.",
+   "secao": "geral",
+   "categoria": "casa-cozinha",
+   "imagem": "https://m.media-amazon.com/images/I/81Zu75Bdk9L._AC_SL500_.jpg",
+   "asin": "B0FJ6RMJ85",
+   "destaque": true,
+   "selo": "⭐ Seleção da casa"
+  },
+  {
+   "nome": "Casa Dona – Jogo de Cama 6 Peças Dupla Face",
+   "descricao": "Edredom e roupa de cama completos, casal queen, na cor bege.",
+   "secao": "geral",
+   "categoria": "casa-cozinha",
+   "imagem": "https://m.media-amazon.com/images/I/71nKFY-8Y8L._AC_SL500_.jpg",
+   "asin": "B0GX2GL6VL",
+   "destaque": true,
+   "selo": "🎁 Boa ideia de presente"
+  },
+  {
+   "nome": "Casa Dona – Kit 4 Travesseiros Percal 50x70 cm",
+   "descricao": "Kit com 4 travesseiros brancos em percal.",
+   "secao": "geral",
+   "categoria": "casa-cozinha",
+   "imagem": "https://m.media-amazon.com/images/I/61lIb9MUkHL._AC_SL500_.jpg",
+   "asin": "B08TF1CTK1"
+  },
+  {
+   "nome": "Tapete Buddemeyer Allure 48x80 cm – 100% Algodão",
+   "descricao": "Tapete de algodão cinza para deixar a casa mais aconchegante.",
+   "secao": "geral",
+   "categoria": "casa-cozinha",
+   "imagem": "https://m.media-amazon.com/images/I/61sn5kTjfHL._AC_SL500_.jpg",
+   "asin": "B0FG9Q7B1J"
+  },
+  {
+   "nome": "Limpador Perfumado Casa & Perfume – Chá Branco 500 ml",
+   "descricao": "Limpeza com perfume gostoso que fica na casa.",
+   "secao": "geral",
+   "categoria": "casa-cozinha",
+   "imagem": "https://m.media-amazon.com/images/I/514byOyetdL._AC_SL500_.jpg",
+   "asin": "B0GTMRYJG4"
+  },
+  {
+   "nome": "Limpador Perfumado para Pisos Casa & Perfume Agradable 500 ml",
+   "descricao": "Para deixar o piso limpo e perfumado.",
+   "secao": "geral",
+   "categoria": "casa-cozinha",
+   "imagem": "https://m.media-amazon.com/images/I/71wNYyWpA+L._AC_SL500_.jpg",
+   "asin": "B08FS8RNRY"
+  },
+  {
+   "nome": "Difusor de Ambientes Giorno Casa – Alecrim 150 ml",
+   "descricao": "Perfuma o ambiente de forma contínua, com aroma de alecrim.",
+   "secao": "geral",
+   "categoria": "casa-cozinha",
+   "imagem": "https://m.media-amazon.com/images/I/81-XQxAc6CL._AC_SL500_.jpg",
+   "asin": "B076X66D6G"
+  },
+  {
+   "nome": "Sachê Perfumado Giorno Casa – Alecrim 15 g",
+   "descricao": "Para gavetas, armários e closets, com aroma de alecrim.",
+   "secao": "geral",
+   "categoria": "casa-cozinha",
+   "imagem": "https://m.media-amazon.com/images/I/91NvXcTsNVL._AC_SL500_.jpg",
+   "asin": "B076X66NHP"
+  },
+  {
+   "nome": "Aromatizador de Ambiente Cereja e Avelã 500 ml",
+   "descricao": "Cheirinho gostoso para a casa toda.",
+   "secao": "geral",
+   "categoria": "casa-cozinha",
+   "imagem": "https://m.media-amazon.com/images/I/51ila3dbiUL._AC_SL500_.jpg",
+   "asin": "B0HHFQBLW1"
+  },
+  {
+   "nome": "Aromatizador Spray Salutar 260 ml",
+   "descricao": "Home spray para casa, quarto, sala e tecidos.",
+   "secao": "geral",
+   "categoria": "casa-cozinha",
+   "imagem": "https://m.media-amazon.com/images/I/512h1qDqCkL._AC_SL500_.jpg",
+   "asin": "B0FTWS227X"
+  },
+  {
+   "nome": "UGREEN – Estojo Organizador de Cabos e HD",
+   "descricao": "Estojo rígido de duas camadas para cabos, carregadores e HD externo.",
+   "secao": "geral",
+   "categoria": "tech",
+   "imagem": "https://m.media-amazon.com/images/I/81eVVH6Ub1L._AC_SL500_.jpg",
+   "asin": "B07DQBC6NH",
+   "destaque": true,
+   "selo": "⭐ Seleção da casa"
+  },
+  {
+   "nome": "FYY – Organizador de Acessórios Eletrônicos",
+   "descricao": "Bolsa de viagem impermeável com duas camadas, para cabos e carregadores.",
+   "secao": "geral",
+   "categoria": "tech",
+   "imagem": "https://m.media-amazon.com/images/I/816yq4kEHXL._AC_SL500_.jpg",
+   "asin": "B0924JMG9W"
+  },
+  {
+   "nome": "tomtoc – Estojo Organizador de Eletrônicos",
+   "descricao": "Bolsa impermeável para celular, cabos, AirPods e pen drive.",
+   "secao": "geral",
+   "categoria": "tech",
+   "imagem": "https://m.media-amazon.com/images/I/61eofmng8JL._AC_SL500_.jpg",
+   "asin": "B09781ZY7X"
+  },
+  {
+   "nome": "Bolsa Organizadora de Cabos e Mouse – Couse",
+   "descricao": "Estojo em couro ecológico com fecho magnético e compartimentos internos.",
+   "secao": "geral",
+   "categoria": "tech",
+   "imagem": "https://m.media-amazon.com/images/I/61babof8xnL._AC_SL500_.jpg",
+   "asin": "B08428LP7C"
+  },
+  {
+   "nome": "Necessaire Organizadora WIWU Tech Minimalis",
+   "descricao": "Necessaire preta para organizar seus acessórios tech.",
+   "secao": "geral",
+   "categoria": "tech",
+   "imagem": "https://m.media-amazon.com/images/I/71hLjsJ1YVL._AC_SL500_.jpg",
+   "asin": "B0CH711P59"
+  },
+  {
+   "nome": "Mouse Gamer Strong Tech – 7 Botões, LED RGB, 3200 DPI",
+   "descricao": "Mouse USB com DPI ajustável e iluminação colorida.",
+   "secao": "geral",
+   "categoria": "tech",
+   "imagem": "https://m.media-amazon.com/images/I/51F3i2n5PRL._AC_SL500_.jpg",
+   "asin": "B0DG9SGMWX"
+  },
+  {
+   "nome": "Coleção Primeira Biblioteca – Box com 10 Livrinhos",
+   "descricao": "Box com 10 livrinhos para os primeiros leitores.",
+   "secao": "geral",
+   "categoria": "infantil",
+   "imagem": "https://m.media-amazon.com/images/I/61DC0rJDDpL._AC_SL500_.jpg",
+   "asin": "6561262131",
+   "destaque": true,
+   "selo": "🎁 Boa ideia de presente"
+  },
+  {
+   "nome": "Mini Bateria Infantil com Prato, Tambor e Baqueta",
+   "descricao": "Instrumento musical de brinquedo, na cor azul.",
+   "secao": "geral",
+   "categoria": "infantil",
+   "imagem": "https://m.media-amazon.com/images/I/7187yw4l2iL._AC_SL500_.jpg",
+   "asin": "B0DHDCFZDJ"
+  },
+  {
+   "nome": "Lanterna Projetora Infantil – 3 Discos, 24 Imagens",
+   "descricao": "Brinquedo educativo que projeta imagens, na cor rosa.",
+   "secao": "geral",
+   "categoria": "infantil",
+   "imagem": "https://m.media-amazon.com/images/I/51XkJ69XtpL._AC_SL500_.jpg",
+   "asin": "B0HHQKRSGQ"
+  },
+  {
+   "nome": "Quebra-Cabeça de Madeira 38 Peças – Viagem ao Espaço",
+   "descricao": "Quebra-cabeça em madeira com tema do espaço.",
+   "secao": "geral",
+   "categoria": "infantil",
+   "imagem": "https://m.media-amazon.com/images/I/81CyV0eWGiL._AC_SL500_.jpg",
+   "asin": "B0D63FK3R6"
+  },
+  {
+   "nome": "Turma da Mônica – Atlas: Conhecendo o Mundo",
+   "descricao": "Atlas com a Turma da Mônica para conhecer o mundo.",
+   "secao": "geral",
+   "categoria": "infantil",
+   "imagem": "https://m.media-amazon.com/images/I/71p5OUptI8L._AC_SL500_.jpg",
+   "asin": "8538091182"
+  },
+  {
+   "nome": "Turma da Mônica Apresenta: Mônica",
+   "descricao": "Livro da Turma da Mônica para a criançada.",
+   "secao": "geral",
+   "categoria": "infantil",
+   "imagem": "https://m.media-amazon.com/images/I/71-De150LiL._AC_SL500_.jpg",
+   "asin": "B086PMVCMS"
+  },
+  {
+   "nome": "Perigoso! Este Livro Contém Coelhos!",
+   "descricao": "Livro infantil divertido para ler junto com as crianças.",
+   "secao": "geral",
+   "categoria": "infantil",
+   "imagem": "https://m.media-amazon.com/images/I/71HsNbyBPBL._AC_SL500_.jpg",
+   "asin": "6526113427"
+  },
+  {
+   "nome": "Escolinha Escreva e Apague II – Coordenação Motora",
+   "descricao": "Atividades de pré-escrita para treinar a coordenação motora.",
+   "secao": "geral",
+   "categoria": "infantil",
+   "imagem": "https://m.media-amazon.com/images/I/61qzWiXMb4L._AC_SL500_.jpg",
+   "asin": "8537643262"
+  },
+  {
+   "nome": "500 Atividades (Verde)",
+   "descricao": "Livro com 500 atividades para a criançada se divertir.",
+   "secao": "geral",
+   "categoria": "infantil",
+   "imagem": "https://m.media-amazon.com/images/I/61eUsS0JahL._AC_SL500_.jpg",
+   "asin": "8537636657"
+  },
+  {
+   "nome": "Bíblia Infantil – Letras Grandes",
+   "descricao": "Bíblia infantil com letras grandes, boa para quem está começando a ler.",
+   "secao": "pequenos",
+   "categoria": "biblias",
+   "imagem": "https://m.media-amazon.com/images/I/61byId+JbEL._AC_SL500_.jpg",
+   "asin": "8537641820"
+  },
+  {
+   "nome": "Abigail – Histórias Bíblicas",
+   "descricao": "A história de Abigail, contada para as crianças.",
+   "secao": "pequenos",
+   "categoria": "historias",
+   "imagem": "https://m.media-amazon.com/images/I/711Yo1x2bwL._AC_SL500_.jpg",
+   "asin": "853805287X"
   }
  ]
 }

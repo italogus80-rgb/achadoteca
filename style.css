@@ -82,3 +82,23 @@ footer a{color:#fff;text-underline-offset:3px}
 .priv p{flex:1}
 .priv .btn{padding:.5rem 1.1rem;white-space:nowrap}
 @media(min-width:700px){.priv{left:auto;max-width:460px}}
+
+/* ===== Persuasão e navegação ===== */
+.trust{display:flex;flex-wrap:wrap;gap:.4rem .9rem;justify-content:center;padding:.8rem 1rem;background:#fff;font-size:.85rem;font-weight:700;box-shadow:0 2px 10px #0001}
+.trust span{white-space:nowrap}
+.hero .btn+.btn{margin-left:.5rem;background:#25d366;color:#fff}
+.busca{display:block;width:100%;max-width:520px;margin:0 auto 1rem;padding:.8rem 1.1rem;border:3px solid var(--accent);border-radius:99px;font-size:1rem;outline:none;background:#fff}
+.busca:focus{box-shadow:0 0 0 4px #ff5fa233}
+#chips{display:grid;grid-template-columns:repeat(2,1fr);gap:.6rem;overflow:visible;padding:.3rem 0 .6rem}
+@media(min-width:700px){#chips{grid-template-columns:repeat(4,1fr)}}
+#chips a{display:flex;flex-direction:column;align-items:center;gap:.1rem;white-space:normal;text-align:center;padding:.8rem .5rem;border-radius:20px;font-size:.95rem}
+#chips a span{font-size:1.8rem}
+#chips a em{font-style:normal;font-weight:500;font-size:.75rem;opacity:.65}
+#chips a:hover em{opacity:.9}
+.sub{margin:-.4rem 0 1rem;opacity:.75}
+.destaques .grid{--g:1}
+.destaques h2{border-bottom-color:var(--yellow)}
+.destaques .card{border:3px solid var(--yellow)}
+.selo{position:absolute;top:8px;left:8px;z-index:2;padding:.25rem .6rem;border-radius:99px;background:var(--yellow);color:var(--ink);font-size:.72rem;font-weight:800;box-shadow:0 2px 8px #0003}
+.thumb{position:relative}
+.micro{display:block;text-align:center;font-size:.7rem;opacity:.6;margin-top:.1rem}
