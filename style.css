@@ -131,3 +131,14 @@ footer a{color:#fff;text-underline-offset:3px}
 #cmpbar{max-width:calc(100% - 1rem);width:max-content;gap:.4rem;padding:.5rem .6rem .5rem .9rem;font-size:.78rem}
 #cmpbar .btn{padding:.45rem .8rem;white-space:nowrap;font-size:.8rem}
 .priv{bottom:4.2rem}
+
+/* ===== Menu alinhado: os 3 links com a mesma altura ===== */
+nav{align-items:center;gap:.25rem}
+nav a{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;height:2.1rem;margin-left:0;padding:0 .75rem;border:2px solid transparent;border-radius:99px;font-size:.95rem;font-weight:800;line-height:1}
+.kidslink{padding:0 .75rem}
+.kidslink .rb{font-weight:800;font-size:inherit;line-height:1}
+@media(max-width:480px){
+  nav{gap:.1rem}
+  nav a{height:1.9rem;padding:0 .5rem;font-size:.78rem;margin-left:0}
+  .kidslink{padding:0 .5rem}
+}
