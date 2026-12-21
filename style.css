@@ -128,3 +128,6 @@ footer a{color:#fff;text-underline-offset:3px}
 .cmpcat{font-weight:800;color:var(--accent)}
 @media(min-width:700px){.cmpcol{font-size:.9rem}}
 @media(prefers-reduced-motion:reduce){.kidslink,.kidsbanner{animation:none!important}}
+#cmpbar{max-width:calc(100% - 1rem);width:max-content;gap:.4rem;padding:.5rem .6rem .5rem .9rem;font-size:.78rem}
+#cmpbar .btn{padding:.45rem .8rem;white-space:nowrap;font-size:.8rem}
+.priv{bottom:4.2rem}
