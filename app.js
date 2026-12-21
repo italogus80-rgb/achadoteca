@@ -14,16 +14,21 @@ const ORDER = {
 };
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
+const hrefDe = (p, tag) => p.link || `https://www.amazon.com.br/dp/${encodeURIComponent(p.asin)}?tag=${tag}`;
+const PROD = {};
+let TAG = "";
+
 function card(p, tag) {
+  PROD[p.asin] = p; TAG = tag;
   const emoji = CATS[p.categoria]?.[0] || "🎁";
   const img = p.imagem
     ? `<img src="${esc(p.imagem)}" alt="${esc(p.nome)}" loading="lazy" width="400" height="400">`
     : `<span class="emoji" aria-hidden="true">${emoji}</span>`;
-  const href = p.link || `https://www.amazon.com.br/dp/${encodeURIComponent(p.asin)}?tag=${tag}`;
+  const href = hrefDe(p, tag);
   const selo = p.selo ? `<span class="selo">${esc(p.selo)}</span>` : "";
   return `<article class="card reveal" data-nome="${esc(p.nome.toLowerCase())}">
     <div class="thumb">${selo}${img}</div>
-    <div class="body"><h3>${esc(p.nome)}</h3><p>${esc(p.descricao)}</p>
+    <div class="body"><label class="cmp"><input type="checkbox" data-asin="${esc(p.asin)}"> ⚖️ Comparar</label><h3>${esc(p.nome)}</h3><p>${esc(p.descricao)}</p>
     <a class="btn" href="${href}" target="_blank" rel="nofollow sponsored noopener">Ver na Amazon</a>
     <small class="micro">Confira preço e entrega na Amazon</small></div></article>`;
 }
@@ -98,4 +103,44 @@ init();
   b.innerHTML = '<p>🍪 Este site não coleta seus dados. Ao clicar nos links, a Amazon pode usar cookies. <a href="politica-de-privacidade.html">Saiba mais</a></p><button class="btn" type="button">Entendi</button>';
   b.querySelector('button').onclick = () => { localStorage.setItem('privOk', '1'); b.remove(); };
   document.body.appendChild(b);
+})();
+
+// ===== Comparador (até 3 produtos) =====
+(function(){
+  const sel = [];
+  const bar = document.createElement('div');
+  bar.id = 'cmpbar'; bar.hidden = true;
+  bar.innerHTML = '<span id="cmpn"></span><button class="btn" id="cmpgo" type="button">Comparar agora</button><button id="cmpx" type="button" aria-label="Limpar">✕</button>';
+  document.body.appendChild(bar);
+  const modal = document.createElement('div');
+  modal.id = 'cmpmodal'; modal.hidden = true;
+  document.body.appendChild(modal);
+
+  const sync = () => {
+    document.querySelectorAll('.cmp input').forEach(i => (i.checked = sel.includes(i.dataset.asin)));
+    bar.hidden = sel.length === 0;
+    document.getElementById('cmpn').textContent = sel.length + ' de 3 escolhido(s)';
+    document.getElementById('cmpgo').disabled = sel.length < 2;
+  };
+  document.addEventListener('change', e => {
+    const i = e.target.closest && e.target.closest('.cmp input');
+    if (!i) return;
+    const a = i.dataset.asin, k = sel.indexOf(a);
+    if (k >= 0) sel.splice(k, 1);
+    else if (sel.length < 3) sel.push(a);
+    else alert('Você pode comparar até 3 produtos. Desmarque um para escolher outro.');
+    sync();
+  });
+  document.getElementById('cmpx').onclick = () => { sel.length = 0; sync(); };
+  document.getElementById('cmpgo').onclick = () => {
+    const L = sel.map(a => PROD[a]).filter(Boolean);
+    const rot = { 'casa-cozinha': 'Casa e cozinha', tech: 'Tech e acessórios', infantil: 'Infantil', biblias: 'Bíblias ilustradas', historias: 'Histórias bíblicas', jogos: 'Jogos e brinquedos', 'quebra-cabecas': 'Quebra-cabeças', colorir: 'Livros de colorir' };
+    modal.innerHTML = '<div class="cmpbox"><button class="cmpclose" type="button" aria-label="Fechar">✕</button><h2>⚖️ Comparar achados</h2><div class="cmpgrid" style="--n:' + L.length + '">' +
+      L.map(p => '<div class="cmpcol">' + (p.imagem ? '<img src="' + esc(p.imagem) + '" alt="" loading="lazy">' : '') +
+        '<h3>' + esc(p.nome) + '</h3><p class="cmpcat">' + esc(rot[p.categoria] || '') + '</p><p>' + esc(p.descricao) + '</p>' +
+        '<a class="btn" href="' + hrefDe(p, TAG) + '" target="_blank" rel="nofollow sponsored noopener">Ver na Amazon</a>' +
+        '<small class="micro">Confira preço e entrega na Amazon</small></div>').join('') + '</div></div>';
+    modal.hidden = false;
+  };
+  modal.addEventListener('click', e => { if (e.target === modal || e.target.closest('.cmpclose')) modal.hidden = true; });
 })();
